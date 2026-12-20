@@ -1,0 +1,2 @@
+# Cegah akses HTTP langsung ke file koneksi (PHP require_once tetap jalan)
+Require all denied

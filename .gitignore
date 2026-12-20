@@ -1,0 +1,12 @@
+# Kredensial database & file uji coba
+config/koneksi.php
+tes_koneksi.php
+setup_admin.php
+
+# File dump database agar email & hash password tidak terpublikasi
+*.sql
+
+# File bawaan sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
